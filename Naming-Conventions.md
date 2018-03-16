@@ -14,10 +14,10 @@ The Microsoft standard is basically (note: See RDMP Deviations below):
 public class MyClass
 {
     //Public so Pascal case
-    public int CurrentAge{get;set;}
+    public int CurrentAge {get; set;}
     
     //Abbreviations of 3+ length should not be capitalised
-    public object MyXmlValidator{get;set;}
+    public object MyXmlValidator {get; set;}
 
     //Public so Pascal case but with cammel case parameter
     public void AddOne(string age)
