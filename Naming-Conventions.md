@@ -9,6 +9,7 @@ The Microsoft standard is basically (note: See RDMP Deviations below):
 * cammelCase for all private properties and local variables within methods (and parameter names of methods)
 * Abbreviations should not be all caps
 * Underscores should be avoided entirely
+* Use Hungarian notation ONLY with form controls (btnSave, lblHeader, etc.)
 
 ```csharp
 public class MyClass
