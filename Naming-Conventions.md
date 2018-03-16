@@ -14,10 +14,10 @@ The Microsoft standard is basically (note: See RDMP Deviations below):
 public class MyClass
 {
     //Public so Pascal case
-    public int CurrentAge {get; set;}
+    public int CurrentAge { get; set; }
     
     //Abbreviations of 3+ length should not be capitalised
-    public object MyXmlValidator {get; set;}
+    public object MyXmlValidator { get; set; }
 
     //Public so Pascal case but with cammel case parameter
     public void AddOne(string age)
@@ -35,7 +35,7 @@ e.g.
 ```csharp
 public class MyClass
 {
-    private readonly int _myMaxCounter
+    private readonly int _myMaxCounter;
 }
 ```
 
@@ -76,10 +76,10 @@ public class MyUIClass : UserControl
 Try to stick to these restrictions but don't correct existing code unless it's low impact fix (unlikely to affect plugin developers).
 
 ## Visual Studio Projects / Solution Folders / Namespaces must exactly match physical disk
-There is one solution file (.sln) which should reference all the projects (.csproj files).  Each csproj file should be in a physical folder on disk which exactly matches the default namespace of the solution and there should be a corresponding Solution Folder declared in the .sln file.
+There is one solution file (.sln) which should reference all the projects (.csproj files). Each csproj file should be in a physical folder on disk which exactly matches the default namespace of the solution and there should be a corresponding Solution Folder declared in the .sln file.
 
 So for example if you want a new area of functionality called `AlienAbduction` then you would first create a folder in the repository root called `AlienAbduction` then open the .sln file and create a 'New Solution Folder' `AlienAbduction`.  Then add your new Project(s) with the Location being the `AlienAbduction` folder.
 
-Once you have done this, run the integration test `EvaluateNamespacesAndSolutionFoldersTests`.  It should tell you if you have done it right.
+Once you have done this, run the integration test `EvaluateNamespacesAndSolutionFoldersTests`. It should tell you if you have done it right.
 
 
